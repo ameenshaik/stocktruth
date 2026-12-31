@@ -1,0 +1,31 @@
+# Local data: never committed
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Java / Maven
+target/
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+
+# Airflow
+airflow/logs/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Secrets
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
